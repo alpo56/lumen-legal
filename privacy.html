@@ -61,7 +61,7 @@
   <main>
     <header>
       <h1>Política de Privacidad de Lumen</h1>
-      <p class="meta">Última actualización: 25 de noviembre de 2026</p>
+      <p class="meta">Última actualización: 12 de diciembre de 2026</p>
       <nav>
         <a href="./privacy.html">Privacidad</a>
         <a href="./delete-account.html">Eliminar cuenta y datos</a>
@@ -103,6 +103,16 @@
         números de tarjeta ni datos bancarios).
       </li>
       <li>
+        <strong>Estadísticas de uso y ubicación aproximada (opcional):</strong> si tienes sesión iniciada y
+        mantienes activada la opción <em>Compartir estadísticas de uso</em>, registramos métricas generales
+        de actividad en la app (sesiones, duración, versión de la aplicación, franja horaria local, número de
+        resúmenes abiertos, noticias completas abiertas y reproducciones/tiempo de audio), así como tu
+        <strong>ciudad y país aproximados obtenidos únicamente mediante tu IP de red</strong> (Lumen nunca
+        utiliza el GPS ni solicita permisos de ubicación). <strong>Nunca registramos qué noticias concretas,
+        titulares ni medios de comunicación lees.</strong> Puedes desactivar esta recopilación en cualquier
+        momento desde <strong>Ajustes → Datos y memoria → Compartir estadísticas de uso</strong>.
+      </li>
+      <li>
         <strong>Almacenamiento local en el dispositivo:</strong> artículos descargados en caché, resúmenes
         generados y preferencias locales cifradas en tu dispositivo.
       </li>
@@ -112,6 +122,7 @@
     <ul>
       <li><strong>Prestación del servicio (ejecución del contrato):</strong> mostrar noticias personalizadas, generar resúmenes, sincronizar tus preferencias entre dispositivos y gestionar el acceso Premium o códigos promocionales.</li>
       <li><strong>Autenticación y seguridad (interés legítimo / ejecución del servicio):</strong> verificar tu identidad mediante Google Sign-In y proteger tu cuenta mediante políticas de acceso por usuario (Row Level Security).</li>
+      <li><strong>Mejora del producto y analítica propia (interés legítimo con opción de desactivación):</strong> analizar de forma agregada y por versión cómo se utilizan las funciones de Lumen para evaluar mejoras y corregir fallos. Puedes oponerte y desactivarlo al instante desde <strong>Ajustes → Datos y memoria</strong>.</li>
       <li><strong>Atención al usuario y cumplimiento legal:</strong> responder solicitudes enviadas a <a href="mailto:apm6981@gmail.com">apm6981@gmail.com</a> y cumplir obligaciones legales aplicables.</li>
     </ul>
     <p><strong>No vendemos tus datos personales</strong> ni los utilizamos para publicidad de terceros.</p>
@@ -125,8 +136,15 @@
       </li>
       <li>
         <strong>Supabase Inc. (Base de datos, autenticación y proxy seguro):</strong> para almacenar de forma
-        cifrada tu perfil, tus preferencias sincronizadas, tus artículos guardados y tu estado de descuentos,
-        así como para enrutar las peticiones de IA de forma segura sin exponer claves en la aplicación.
+        cifrada tu perfil, tus preferencias sincronizadas, tus artículos guardados, tu estado de descuentos y
+        (si no lo has desactivado) tus estadísticas generales de uso, así como para enrutar las peticiones de
+        IA de forma segura sin exponer claves en la aplicación.
+      </li>
+      <li>
+        <strong>Servicio de geolocalización por IP (GeoJS / ipwho.is):</strong> cuando las estadísticas de uso
+        están activas, la app realiza una consulta periódica (cada 12 horas) para obtener únicamente la ciudad
+        y el país aproximados asociados a tu dirección IP pública, sin enviar tu correo, identificador de cuenta
+        ni historial de lectura.
       </li>
       <li>
         <strong>Google Gemini API (Inteligencia Artificial):</strong> para generar resúmenes de noticias
@@ -145,7 +163,7 @@
     <h2>6. Tus derechos y eliminación de cuenta</h2>
     <p>
       De acuerdo con el RGPD, puedes ejercer tus derechos de <strong>acceso, rectificación, supresión (derecho al olvido),
-      limitación y portabilidad</strong> en cualquier momento.
+      oposición, limitación y portabilidad</strong> en cualquier momento.
     </p>
     <p>
       <strong>Cómo eliminar tu cuenta y todos tus datos en la nube al instante:</strong>
@@ -153,7 +171,7 @@
     <ol>
       <li>Abre <strong>Lumen</strong> y entra en <strong>Ajustes → Cuenta y sincronización</strong>.</li>
       <li>Pulsa en el enlace inferior: <em>"Si quieres borrar tu usuario de Lumen en la nube, y que borremos todos tus datos, clica aquí"</em>.</li>
-      <li>Confirma la eliminación permanente. Se borrarán inmediatamente tu usuario autenticado, tu perfil y todo tu estado sincronizado en Supabase.</li>
+      <li>Confirma la eliminación permanente. Se borrarán inmediatamente tu usuario autenticado, tu perfil, tu estado sincronizado y cualquier estadística de uso asociada en Supabase.</li>
     </ol>
     <p>
       También puedes consultar las instrucciones web en
